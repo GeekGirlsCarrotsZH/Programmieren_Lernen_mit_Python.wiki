@@ -26,7 +26,7 @@ Importiere die Bibliothek time. Die jetztige Uhrzeit kriegst Du durch den Befehl
 **Tipp 2:** 
 Speichere die Sonnenuntergangs- und Sonnenaufgangszeiten für jeden Monat in 2 separaten Dictionnaires.
 
-[Link zum Beispielcode](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt2_IstEsDraussenDunkel.py), Quelle: [usingpython.com](usingpython.com)
+[Link zum Beispielcode](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Projekt2_IstEsDraussenDunkel.py), Quelle: [usingpython.com](usingpython.com)
 
 <br><br>
 
@@ -39,4 +39,4 @@ Benutze den Befehl `print(chr(7))` um den Alarm zu läuten. `chr(7)` ist das Zei
 **Tipp 2:**
 Um das System eine gewisse Zeit warten zu lassen benutze den Befehl `sleep(sekunden)`, z.B. `sleep(1)` um 1 Sekunde zu warten.
 
-[Link zum Beispiel-Code](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt3_Wecker.py), Quelle: http://www.dancingbison.com, https://code.activestate.com/recipes/579117-simple-command-line-alarm-clock-in-python
+[Link zum Beispiel-Code](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Projekt3_Wecker.py), Quelle: http://www.dancingbison.com, https://code.activestate.com/recipes/579117-simple-command-line-alarm-clock-in-python
