@@ -16,7 +16,7 @@ Die Anleitung dazu findest Du in der Datei [Anleitung_PythonAnywhereSetup.pdf](h
 <br><br>
 
 ## Während dem Kurs:
-Das Skript zum Kurs findest Du unter [Kursunterlagen Teil 1](https://github.com/slmueller/Programmieren_Lernen_mit_Python/wiki/Kursunterlagen---Teil-1). 
+Das Skript zum Kurs findest Du unter [Kursunterlagen Teil 1](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/wiki/Kursunterlagen-Teil-1). 
 Den Code für die erste Kurshälfte findest Du im File [PythonCode_Teil1.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/PythonCode_Teil1).
 <br><br>
 
