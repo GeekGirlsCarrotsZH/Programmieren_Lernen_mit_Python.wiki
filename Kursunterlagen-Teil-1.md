@@ -140,7 +140,7 @@ Python hat mehrere built-in Datentypen.
 | long	| erdbevölkerung = 7000000000 |	long kann mehr Ziffern enthalten als int |
 | float | pi = 3.14159 | Zahl mit Kommastellen |
 | string | “Das ist ein String.” | Text |
-| bool | ich_mag_schokolade = true ich_mag_rosenkohl = false | Wahr/falsch |
+| bool | ich_mag_schokolade = True ich_mag_rosenkohl = False | Wahr/falsch |
 | None | meineGiraffe = None | Nullwert, leere Variable |
 
 Man kann verschiedene Datentypen ineinander umwandeln:
