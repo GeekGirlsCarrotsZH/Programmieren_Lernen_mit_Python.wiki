@@ -26,7 +26,7 @@ Das startet eine Konsole mit Python Version 3.6.
 <br><br>
 
 ## 2. Der erste Befehl:
-Tippe print(“Hello, world”) in die Konsole hinter dem Prompt (>>>). Drück die Enter-Taste.
+Tippe print("Hello, world") in die Konsole hinter dem Prompt (>>>). Drück die Enter-Taste.
 ```python
 >>> print("Hello, world")
 Hello, world
@@ -67,7 +67,7 @@ Zahlen werden automatisch in Brüche umgewandelt.
 Trotz dieser Abkürzung ist es auf Dauer mühsam nur mit der Konsole zu arbeiten. Jedes Mal wenn Du das Programm schliesst geht alles verloren was Du zuvor eingetippt hast. Es lohnt sich Deinen Code als Python-Datei abzuspeichern. 
 
 Dies können wir im oberen Feld machen:
-Tippe `print(“Hello, world”)` in die Datei klicke auf **“Run”**. Wieder wird `“Hello, world”` in der Konsole angezeigt.
+Tippe `print("Hello, world")` in die Datei klicke auf **“Run”**. Wieder wird `"Hello, world"` in der Konsole angezeigt.
 <br>
 ![Kurs_Teil1_Bild6](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild6.png)
 <br>
@@ -84,7 +84,7 @@ Wenn man einzelne Befehle nicht ausführen möchte kann man sie auskommentieren.
 
 ```python 
 # Dies ist ein Kommentar  
-# print(“Hello world”)      #Der Befehl wird nicht mehr ausgeführt  
+# print("Hello world")      #Der Befehl wird nicht mehr ausgeführt  
 """ 
 Man kann auch mehrere 
 Linien auskommentieren. 
@@ -115,8 +115,8 @@ Für Variablennamen gelten folgende Regeln:
 1. Sie müssen mit einem Buchstaben oder _ beginnen
 1. Sie enthalten nur Buchstaben, Ziffern oder _
 
-Erlaubt:    dinge3, ich_mag_dich, bAsTa <br>
-Verboten:    3dinge, ich-mag-dich, $basta!
+Erlaubt:    dinge3, ich_mag_python, bAsTa <br>
+Verboten:    3dinge, ich-mag-python, $basta!
 
 Ausserdem gibt es in Python einige Wörter die eine spezielle Bedeutung haben. Auch diese dürfen als Variablennamen nicht verwendet werden.
 
@@ -149,12 +149,12 @@ Man kann verschiedene Datentypen ineinander umwandeln:
 # int in string umwandeln  
 eineZahl = 356              # int  
 einString = str(eineZahl)   # string  
-print(“Tage im Jahr: “ + einString) # ohne Umwandlung in string gäbe es eine Fehlermeldung
+print("Tage im Jahr: " + einString) # ohne Umwandlung in string gäbe es eine Fehlermeldung
 	  
 # string in int umwandeln  
-einString = “200”               # string  
+einString = "200"               # string  
 eineZahl = int(einString)       # int  
-eineZahl = int(“irgendetwas)    # error  
+eineZahl = int("irgendetwas")    # error  
 ```
 
 Wir haben bereits einige Operationen mit Zahlen gesehen, z.B. Addition. Hier folgen ein paar Beispiele was man mit strings alles machen kann.
@@ -162,14 +162,14 @@ Wir haben bereits einige Operationen mit Zahlen gesehen, z.B. Addition. Hier fol
 ```python
 # Strings:  
 # Probiere das direkt in der Konsole aus  
-name = “Elsa”  
+name = "Elsa"  
 len(name)   # Länge = 4 Buchstaben  
 name[0] # index, 1. Position = 0, => E  
 name[1] # => l  
 name[1:2]   # Abschnitt Position 1 – 2 => ls  
 	  
 # Zusammensetzen:  
-info = “ die Königin aus Frozen”  
+info = " die Königin aus Frozen"  
 zusammengesetzt = name + info   # => Elsa die Königin aus Frozen  
 print(zusammengesetzt)  
 	  
@@ -201,7 +201,7 @@ Ein weiterer Datentyp sind Listen. Wie der Name schon sagt handelt es sich dabei
 ```python
 # Liste  
 zahlen = [4, 5, 6]                                                 # Liste mit 3 Zahlen  
-namen = [“Andrea”, “Laura”, “Stefan”, “Andrea”]  # Elemente können mehrmals vorkommen  
+namen = ["Andrea", "Laura", "Stefan", "Andrea"]  # Elemente können mehrmals vorkommen  
 # kann unterschiedliche Datentypen enthalten:  
 erinnern = ["Abo bezahlen Juni", 12345, "Passwort1", [101, 853, 250]];  
 print(erinnern)  
@@ -210,11 +210,11 @@ print(erinnern)
 li = [] # leere Liste  
 	  
 # append – ans Ende der Liste anhängen  
-li.append(“Apfel”)  
-li.append(“Trauben”)  
-li.append(“Birne”)  
-li.append(“Banane”)  
-li.append(“Kiwi”)  
+li.append("Apfel")  
+li.append("Trauben")  
+li.append("Birne")  
+li.append("Banane")  
+li.append("Kiwi")  
 print(li)  
 	  
 # Ein Element auswählen: Index beginnt bei 0  
@@ -226,7 +226,7 @@ li[-1]                  # letztes Element => Birne
 li[1:2]                 # Abschnitt => [Trauben, Birne]  
 	  
 # Element an einer bestimmten Stelle einfügen  
-li.insert(0, “Ananas”)  # => [Ananas, Apfel, Trauben, Birne]  
+li.insert(0, "Ananas")  # => [Ananas, Apfel, Trauben, Birne]  
 print(li)  
 	  
 # Sachen aus dem Korb nehmen:  
@@ -235,7 +235,7 @@ li.pop()                # Kiwi essen => [Ananas, Apfel, Trauben, Birne, Banane]
 print(li)  
 banana = li.pop()       # Banane für später aufheben => [Ananas, Apfel, Trauben, Birne]  
 del li[0]               # Element an Position 0 wegnehmen => [Apfel, Trauben, Birne]  
-li.remove(“Trauben”)    # das Element löschen wenn es das erste Mal vorkommt  
+li.remove("Trauben")    # das Element löschen wenn es das erste Mal vorkommt  
 print(li)  
 	  
 li.sort()               # liste alphanumerisch sortieren
@@ -265,11 +265,11 @@ del telefonbuch["Heinz"]                                            # Eintrag l�
 # Einträge abrufen  
 # ein Dictionare ist ungeordnet! telefonbuch[1] funktioniert nicht.  
 telNr = telefonbuch["Laura"]            # Einträge werden über ihre Keys abgerufen  
-telefonbuch[“Andrea] = "0448566666"     # Wert ändern  
-telefonbuch[“Elefant”]                  # Error  
+telefonbuch["Andrea"] = "0448566666"     # Wert ändern  
+telefonbuch["Elefant"]                  # Error  
 "Elefant" in telefonbuch                # Schauen ob Elefant im Telefonbuch => False  
 telefonbuch.get("Andrea")        
-telefonbuch.get(“Elefant”)              # None --> kein Error!  
+telefonbuch.get("Elefant")              # None --> kein Error!  
 	  
 # Alle Keys / Values auf einmal  
 print(telefonbuch.keys())               # alle Namen  
