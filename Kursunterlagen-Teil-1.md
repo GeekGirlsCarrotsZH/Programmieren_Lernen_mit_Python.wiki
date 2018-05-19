@@ -125,11 +125,6 @@ Beispiele:
 and      assert   break    del      if	elif	else	while	import	in	is	not	or
 ```
 
-_Zusatzwissen:_
-
-_Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary)._
-<br><br>
-
 ## 7. Datentypen
 
 Python hat mehrere built-in Datentypen.
@@ -155,25 +150,12 @@ print("Tage im Jahr: " + einString) # ohne Umwandlung in string gäbe es eine Fe
 einString = "200"               # string  
 eineZahl = int(einString)       # int  
 eineZahl = int("irgendetwas")    # error  
-```
+```	  
 
-Wir haben bereits einige Operationen mit Zahlen gesehen, z.B. Addition. Hier folgen ein paar Beispiele was man mit strings alles machen kann.
-
-```python
-# Strings:  
-# Probiere das direkt in der Konsole aus  
-name = "Elsa"  
-len(name)   # Länge = 4 Buchstaben  
-name[0] # index, 1. Position = 0, => E  
-name[1] # => l  
-name[1:2]   # Abschnitt Position 1 – 2 => ls  
-	  
 # Zusammensetzen:  
 info = " die Königin aus Frozen"  
 zusammengesetzt = name + info   # => Elsa die Königin aus Frozen  
 print(zusammengesetzt)  
-	  
-print(name * 3) # Multiplikation vervielfacht den string => ElsaElsaElsa  
 ```
 <br><br>
 
@@ -213,8 +195,6 @@ li = [] # leere Liste
 li.append("Apfel")  
 li.append("Trauben")  
 li.append("Birne")  
-li.append("Banane")  
-li.append("Kiwi")  
 print(li)  
 	  
 # Ein Element auswählen: Index beginnt bei 0  
@@ -222,27 +202,16 @@ print(li)
 # Probier das direkt in der Konsole aus  
 li[0]                   # => Apfel, print(li[0])  
 li[1]                   # => Trauben  
-li[-1]                  # letztes Element => Birne  
-li[1:2]                 # Abschnitt => [Trauben, Birne]  
-	  
-# Element an einer bestimmten Stelle einfügen  
-li.insert(0, "Ananas")  # => [Ananas, Apfel, Trauben, Birne]  
-print(li)  
 	  
 # Sachen aus dem Korb nehmen:  
 # pop – Element vom Ende wegnehmen  
 li.pop()                # Kiwi essen => [Ananas, Apfel, Trauben, Birne, Banane]  
 print(li)  
 banana = li.pop()       # Banane für später aufheben => [Ananas, Apfel, Trauben, Birne]  
-del li[0]               # Element an Position 0 wegnehmen => [Apfel, Trauben, Birne]  
-li.remove("Trauben")    # das Element löschen wenn es das erste Mal vorkommt  
 print(li)  
 	  
 li.sort()               # liste alphanumerisch sortieren
 # funktioniert nur wenn alle Elemente den gleichen Datentyp haben  
-	  
-li2 = li[:]             # neue Kopie der Liste machen  
-# li2 = li, würde dazu führen, dass beide Variablen zur selben Liste zeigen. D.h. wenn li verändert wird, so ändert auch li2  
 ```
 <br><br>
 
@@ -257,22 +226,14 @@ Unten siehst Du verschiedene Operationen die man mit dem Dictionary machen kann.
 # Dictionary: wie ein Wörterbuch, 1 Wort (Key) – 1 Definition (Value)  
 telefonbuch = {}  
 telefonbuch = {"Andrea": "079 876 54 32", "Laura": "044 765 34 23"} # Keys müssen einzigartig sein  
-telefonbuch["Heinz"] = "079 892 23 09"                           # Element hinzufügen  
+telefonbuch["Heinz"] = "079 812 66 12"                           # Element hinzufügen  
+telefonbuch["Andrea"] = "044 892 23 09"
 print(telefonbuch)  
-telefonbuch["Heinz"] = ["Meier", "Bahnhofstrasse 9", "Dübendorf"]   # Werte können unterschiedliche Datentypen sein, z.B. eine Liste  
-del telefonbuch["Heinz"]                                            # Eintrag löschen  
+telefonbuch["Andrea"] = ["Meier", "Bahnhofstrasse 9", "Dübendorf"]   # Werte können unterschiedliche Datentypen sein, z.B. eine Liste  
 
 # Einträge abrufen  
-# ein Dictionare ist ungeordnet! telefonbuch[1] funktioniert nicht.  
+# ein Dictionnaire ist ungeordnet! telefonbuch[1] funktioniert nicht.  
 telNr = telefonbuch["Laura"]            # Einträge werden über ihre Keys abgerufen  
-telefonbuch["Andrea"] = "0448566666"     # Wert ändern  
-telefonbuch["Elefant"]                  # Error  
-"Elefant" in telefonbuch                # Schauen ob Elefant im Telefonbuch => False  
 telefonbuch.get("Andrea")        
 telefonbuch.get("Elefant")              # None --> kein Error!  
-	  
-# Alle Keys / Values auf einmal  
-print(telefonbuch.keys())               # alle Namen  
-print(telefonbuch.values())             # alle Nummern  
-# Einträge in keys und values haben nicht zwingend dieselbe Reihenfolge  
 ```
