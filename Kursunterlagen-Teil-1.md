@@ -192,22 +192,20 @@ print(erinnern)
 li = [] # leere Liste  
 	  
 # append – ans Ende der Liste anhängen  
-li.append("Apfel")  
 li.append("Trauben")  
+li.append("Apfel")  
 li.append("Birne")  
 print(li)  
 	  
 # Ein Element auswählen: Index beginnt bei 0  
-# [Apfel, Trauben, Birne]  
+# [Trauben, Apfel, Birne]  
 # Probier das direkt in der Konsole aus  
-li[0]                   # => Apfel, print(li[0])  
-li[1]                   # => Trauben  
+li[0]                   # => Trauben, print(li[0])  
+li[1]                   # => Apfel  
 	  
 # Sachen aus dem Korb nehmen:  
 # pop – Element vom Ende wegnehmen  
-li.pop()                # Kiwi essen => [Ananas, Apfel, Trauben, Birne, Banane]  
-print(li)  
-banana = li.pop()       # Banane für später aufheben => [Ananas, Apfel, Trauben, Birne]  
+birne = li.pop()                # Birne rausnehmen => [Trauben, Apfel, Birne]  
 print(li)  
 	  
 li.sort()               # liste alphanumerisch sortieren
@@ -235,5 +233,4 @@ telefonbuch["Andrea"] = ["Meier", "Bahnhofstrasse 9", "Dübendorf"]   # Werte k�
 # ein Dictionnaire ist ungeordnet! telefonbuch[1] funktioniert nicht.  
 telNr = telefonbuch["Laura"]            # Einträge werden über ihre Keys abgerufen  
 telefonbuch.get("Andrea")        
-telefonbuch.get("Elefant")              # None --> kein Error!  
 ```
