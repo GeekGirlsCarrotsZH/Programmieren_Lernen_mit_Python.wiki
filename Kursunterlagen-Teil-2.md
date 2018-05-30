@@ -54,6 +54,8 @@ Dies ist die if-Anweisung, mit der Sie eine bedingte Ausführung ausführen kön
 
 Als Schema sieht es so aus:
 
+![](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/if_anweisung.png)
+
 ### Listen Abstraktion (List comprehension)
 
 Die Listen-Abstraktion ist eine einfache und elegante Methode, um Listen zu erzeugen oder zu definieren. Mit Listen-Abstraktion können wir eine Liste erzeugen, und dann durch Anwendung verschiedene Operationen, durch jedes Element der Liste “gehen” und bestimmte Operationen auf diese Elemente durchführen.
