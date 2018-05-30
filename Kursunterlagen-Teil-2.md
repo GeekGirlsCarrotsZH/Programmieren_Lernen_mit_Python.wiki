@@ -26,6 +26,9 @@ Die while-Anweisung ist sehr flexibel. Es kann verwendet werden, um einen Codebl
     9
     10
 
+Als Schema sieht es so aus:
+
+![](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/while_schleife.png)
 ### for - Schleife
 Diese Schleife ist ein Sequenz-Iterator in Python. Sie kann durch Elemente eines Objekts laufen.
 
@@ -48,6 +51,8 @@ Dies ist die if-Anweisung, mit der Sie eine bedingte Ausführung ausführen kön
 	    print ('Hallo Alma!')
 	
     Hallo Alma!
+
+Als Schema sieht es so aus:
 
 ### Listen Abstraktion (List comprehension)
 
