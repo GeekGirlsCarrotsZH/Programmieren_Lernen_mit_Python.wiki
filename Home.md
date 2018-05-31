@@ -18,7 +18,8 @@ Die Anleitung dazu findest Du in der Datei [Anleitung_PythonAnywhereSetup.pdf](h
 ## Während dem Kurs:
 Das Skript zum Kurs findest Du unter [Kursunterlagen Teil 1](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/wiki/Kursunterlagen-Teil-1) und [Kursunterlagen Teil 2](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/wiki/Kursunterlagen-Teil-2). 
 Den Code für die erste Kurshälfte findest Du im File [PythonCode_Teil1.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/PythonCode_Teil1), den Code für die zweite Kurshälfte in [Projekt1_files_umbenennen.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Projekt1_files_umbenennen.py) 
-<br>
+<br><br>
+
 Die wichtigsten Befehle sind auf einem [Cheat-Sheet](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Sonderzeichen_Windows.docx) zusammengefasst. Das Dokument enthält auch Tastenkürzel für die wichtigsten Sonderzeichen (#[]| etc.). Für Windows haben wir ein [zusätzliches Dokument](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Sonderzeichen_Windows.docx) mit noch mehr Sonderzeichen drin.
 <br><br>
 
