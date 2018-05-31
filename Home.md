@@ -17,7 +17,7 @@ Die Anleitung dazu findest Du in der Datei [Anleitung_PythonAnywhereSetup.pdf](h
 
 ## Während dem Kurs:
 Das Skript zum Kurs findest Du unter [Kursunterlagen Teil 1](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/wiki/Kursunterlagen-Teil-1) und [Kursunterlagen Teil 2](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/wiki/Kursunterlagen-Teil-2). 
-Den Code für die erste Kurshälfte findest Du im File [PythonCode_Teil1.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/PythonCode_Teil1). Den Code für die zweite Kurshälfte findest Du im File [Projekt1_files_umbenennen.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Projekt1_files_umbenennen.py) 
+Den Code für die erste Kurshälfte findest Du im File [PythonCode_Teil1.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/PythonCode_Teil1), den Code für die zweite Kurshälfte in [Projekt1_files_umbenennen.py](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Projekt1_files_umbenennen.py) 
 <br><br>
 
 ## Nach dem Kurs:
