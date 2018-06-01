@@ -152,7 +152,8 @@ eineZahl = int(einString)       # int
 eineZahl = int("irgendetwas")    # error  
 ```	  
 
-# Zusammensetzen:  
+## Zusammensetzen:  
+``` python
 info = " die Königin aus Frozen"  
 zusammengesetzt = name + info   # => Elsa die Königin aus Frozen  
 print(zusammengesetzt)  
