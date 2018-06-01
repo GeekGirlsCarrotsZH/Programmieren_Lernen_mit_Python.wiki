@@ -15,11 +15,11 @@ c) Gib “ErsteSchritte.py” als Dateinamen ein und klicke auf “New File”. 
 
 Das erstellt eine neue Datei. Du kannst nun Befehle in die Datei eingeben und diese speichern (****“Save”****) oder laufen lassen (**“>>> Run”**).
 <br>
-
+![Kurs_Teil1_Bild4_2.png](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild4_2.png)
 <br><br>
 
 
-d) Öffne eine Konsole indem Du auf “Bash Console here” klickst. 
+d) Öffne eine Konsole indem Du auf “>>>Run” klickst. 
 Das startet eine Konsole mit Python Version 3.6.
 <br>
 ![Kurs_Teil1_Bild5](https://github.com/GeekGirlsCarrotsZH/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild5.png)
