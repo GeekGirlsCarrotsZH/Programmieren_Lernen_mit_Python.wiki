@@ -159,6 +159,7 @@ print(zusammengesetzt)
 ```
 <br><br>
 
+
 ## 8. Input/Output von der Konsole
 
 Manchmal möchte man den User nach einem Wert fragen. Das macht man mit dem Wort input. Durch input kriegt man den Wert den der User in die Konsole eingibt.
