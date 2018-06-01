@@ -200,18 +200,18 @@ li.append("Trauben")
 li.append("Apfel")  
 li.append("Birne")  
 print(li)  
+
+# Sachen aus dem Korb nehmen:  
+# pop – Element vom Ende wegnehmen  
+birne = li.pop()                # Birne rausnehmen => [Trauben, Apfel, Birne]  
+print(li)  
 	  
 # Ein Element auswählen: Index beginnt bei 0  
 # [Trauben, Apfel, Birne]  
 # Probier das direkt in der Konsole aus  
 li[0]                   # => Trauben, print(li[0])  
 li[1]                   # => Apfel  
-	  
-# Sachen aus dem Korb nehmen:  
-# pop – Element vom Ende wegnehmen  
-birne = li.pop()                # Birne rausnehmen => [Trauben, Apfel, Birne]  
-print(li)  
-	  
+	  	  
 li.sort()               # liste alphanumerisch sortieren
 # funktioniert nur wenn alle Elemente den gleichen Datentyp haben  
 ```
