@@ -143,7 +143,7 @@ Man kann verschiedene Datentypen ineinander umwandeln:
 
 ```python
 # int in string umwandeln  
-eineZahl = 356              # int  
+eineZahl = 365              # int  
 einString = str(eineZahl)   # string  
 print("Tage im Jahr: " + einString) # ohne Umwandlung in string gäbe es eine Fehlermeldung
 	  
