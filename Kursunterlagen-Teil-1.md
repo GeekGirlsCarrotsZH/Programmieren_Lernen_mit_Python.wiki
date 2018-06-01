@@ -228,13 +228,15 @@ Unten siehst Du verschiedene Operationen die man mit dem Dictionary machen kann.
 # Dictionary: wie ein Wörterbuch, 1 Wort (Key) – 1 Definition (Value)  
 telefonbuch = {}  
 telefonbuch = {"Andrea": "079 876 54 32", "Laura": "044 765 34 23"} # Keys müssen einzigartig sein  
-telefonbuch["Heinz"] = "079 812 66 12"                           # Element hinzufügen  
-telefonbuch["Andrea"] = "044 892 23 09"
-print(telefonbuch)  
-telefonbuch["Andrea"] = ["Meier", "Bahnhofstrasse 9", "Dübendorf"]   # Werte können unterschiedliche Datentypen sein, z.B. eine Liste  
 
 # Einträge abrufen  
 # ein Dictionnaire ist ungeordnet! telefonbuch[1] funktioniert nicht.  
 telNr = telefonbuch["Laura"]            # Einträge werden über ihre Keys abgerufen  
-telefonbuch.get("Andrea")        
+telefonbuch.get("Andrea")    
+
+# Element verändern:
+telefonbuch["Andrea"] = "044 892 23 09"
+print(telefonbuch)  
+
+telefonbuch["Heinz"] = "079 812 66 12"                           # Element hinzufügen      
 ```
