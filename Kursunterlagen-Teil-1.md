@@ -124,6 +124,7 @@ Beispiele:
 ```python
 and      assert   break    del      if	elif	else	while	import	in	is	not	or
 ```
+<br><br>
 
 ## 7. Datentypen
 
@@ -152,7 +153,7 @@ eineZahl = int(einString)       # int
 eineZahl = int("irgendetwas")    # error  
 ```	  
 
-## Zusammensetzen:  
+### Zusammensetzen:  
 ``` python
 info = " die Königin aus Frozen"  
 zusammengesetzt = name + info   # => Elsa die Königin aus Frozen  
