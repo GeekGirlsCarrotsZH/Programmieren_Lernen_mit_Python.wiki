@@ -155,8 +155,9 @@ eineZahl = int("irgendetwas")    # error
 
 ### Zusammensetzen:  
 ``` python
-info = " die Königin aus Frozen"  
-zusammengesetzt = name + info   # => Elsa die Königin aus Frozen  
+vorname = "Elsa"
+nachname = "Arendelle"  
+zusammengesetzt = name + nachname   # => Elsa Arendelle
 print(zusammengesetzt)  
 ```
 <br><br>
